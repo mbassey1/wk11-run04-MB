@@ -14,7 +14,7 @@ permissions:
 jobs:
   destroy:
     name: "Destroy | run04 | 2026-12-25 14:50 PST"
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04 
 
     steps:
       - name: Verify Confirmation
