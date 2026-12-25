@@ -20,7 +20,7 @@ jobs:
   # The first job in our workflow 
   plan:
     # An easy to understand name and the OS that our runner will use 
-    name: Terraform Plan
+    name: "Plan | run04 | 2026-12-25 14:50 PST"
     runs-on: ubuntu-24.04
     # the commands/actions that our job will run (in order)
     steps:
@@ -70,7 +70,7 @@ jobs:
 
 # next job (on a fresh runner)
   apply:
-    name: Terraform Apply
+    name: "Apply | run04 | 2026-12-25 14:50 PST"
     runs-on: ubuntu-24.04
     # Don't run job till the plan job is done 
     needs: plan
